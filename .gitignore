@@ -11,3 +11,6 @@ DESIGN.md
 state/
 logs/
 *.ndjson
+
+# release packaging output
+dist/
