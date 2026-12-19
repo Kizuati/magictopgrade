@@ -1,0 +1,13 @@
+target/
+**/*.rs.bk
+*.log
+.DS_Store
+
+# internal — not for GitHub
+AGENTS.md
+DESIGN.md
+
+# runtime state written by local test runs
+state/
+logs/
+*.ndjson
